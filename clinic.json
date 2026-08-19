@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Dr. Sarah Ahmed",
+    "specialty": "Cardiologist",
+    "availability": [
+      {
+        "datetime": "2026-08-20 09:00",
+        "booked_by": "Muhammad Saad Khan"
+      },
+      {
+        "datetime": "2026-08-20 10:00",
+        "booked_by": "Ali Khan"
+      },
+      {
+        "datetime": "2026-08-20 11:00",
+        "booked_by": null
+      },
+      {
+        "datetime": "2026-08-21 09:00",
+        "booked_by": null
+      },
+      {
+        "datetime": "2026-08-21 14:00",
+        "booked_by": null
+      }
+    ]
+  },
+  {
+    "name": "Dr. Imran Malik",
+    "specialty": "Dermatologist",
+    "availability": [
+      {
+        "datetime": "2026-08-20 13:00",
+        "booked_by": "Shaikh Sahab"
+      },
+      {
+        "datetime": "2026-08-20 14:00",
+        "booked_by": null
+      },
+      {
+        "datetime": "2026-08-21 10:00",
+        "booked_by": "Sara Iqbal"
+      },
+      {
+        "datetime": "2026-08-21 11:00",
+        "booked_by": null
+      },
+      {
+        "datetime": "2026-08-22 09:00",
+        "booked_by": null
+      }
+    ]
+  },
+  {
+    "name": "Dr. Fatima Raza",
+    "specialty": "Pediatrician",
+    "availability": [
+      {
+        "datetime": "2026-08-20 15:00",
+        "booked_by": null
+      },
+      {
+        "datetime": "2026-08-20 16:00",
+        "booked_by": "Ahmed Sheikh"
+      },
+      {
+        "datetime": "2026-08-21 15:00",
+        "booked_by": null
+      },
+      {
+        "datetime": "2026-08-22 10:00",
+        "booked_by": null
+      },
+      {
+        "datetime": "2026-08-22 11:00",
+        "booked_by": null
+      }
+    ]
+  },
+  {
+    "name": "Dr. Bilal Hassan",
+    "specialty": "Cardiologist",
+    "availability": [
+      {
+        "datetime": "2026-08-20 09:30",
+        "booked_by": "Abdullah"
+      },
+      {
+        "datetime": "2026-08-21 10:30",
+        "booked_by": null
+      },
+      {
+        "datetime": "2026-08-21 16:00",
+        "booked_by": null
+      },
+      {
+        "datetime": "2026-08-22 14:00",
+        "booked_by": "Zainab Ali"
+      }
+    ]
+  }
+]
